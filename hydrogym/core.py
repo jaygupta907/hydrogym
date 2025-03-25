@@ -323,7 +323,7 @@ class TransientSolver:
 
 class FlowEnv(gymnasium.Env):
 
-  def __init__(self, env_config: dict):
+  def __init__(self, env_config: dict,render_mode='human'):
     self.flow: PDEBase = env_config.get("flow")(
         **env_config.get("flow_config", {}))
     self.solver: TransientSolver = env_config.get("solver")(
@@ -332,6 +332,7 @@ class FlowEnv(gymnasium.Env):
     self.max_steps: int = env_config.get("max_steps", int(1e6))
     self.iter: int = 0
     self.q0: self.flow.StateType = self.flow.copy_state()
+    self.render_mode = render_mode
 
     self.observation_space = gymnasium.spaces.Box(
         low=-np.inf,

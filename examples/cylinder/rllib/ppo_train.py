@@ -71,8 +71,7 @@ if __name__ == "__main__":
             "callbacks": [log],
             "max_steps": 1000,
         },
-        # Use GPUs iff `RLLIB_NUM_GPUS` env var set to > 0.
-        "num_gpus": int(os.environ.get("RLLIB_NUM_GPUS", "0")),
+        "num_gpus": 1,
         "model": {
             "custom_model": "cav_actor",
             "vf_share_layers": True,

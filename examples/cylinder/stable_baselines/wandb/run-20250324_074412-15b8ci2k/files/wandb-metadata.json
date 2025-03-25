@@ -1,0 +1,42 @@
+{
+  "os": "Linux-6.8.0-52-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.12.9",
+  "startedAt": "2025-03-24T14:44:12.580366Z",
+  "program": "/home/jay/hydrogym/examples/cylinder/stable_baselines/ppo_cylinder.py",
+  "codePath": "examples/cylinder/stable_baselines/ppo_cylinder.py",
+  "git": {
+    "remote": "https://github.com/jaygupta907/hydrogym.git",
+    "commit": "6d1c66160582056be92e22c91fba090107fa25a7"
+  },
+  "email": "ae21b026@smail.iitm.ac.in",
+  "root": "/home/jay/hydrogym/examples/cylinder/stable_baselines",
+  "host": "rafalkocielnik-System-Product-Name",
+  "executable": "/home/jay/miniconda3/envs/hydrogym/bin/python",
+  "codePathLocal": "ppo_cylinder.py",
+  "cpu_count": 12,
+  "cpu_count_logical": 24,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "3936290357248",
+      "used": "2967738707968"
+    }
+  },
+  "memory": {
+    "total": "66592849920"
+  },
+  "cpu": {
+    "count": 12,
+    "countLogical": 24
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4090",
+      "memoryTotal": "25757220864",
+      "cudaCores": 16384,
+      "architecture": "Ada"
+    }
+  ],
+  "cudaVersion": "12.4"
+}

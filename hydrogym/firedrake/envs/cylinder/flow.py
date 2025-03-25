@@ -185,6 +185,7 @@ class CylinderBase(FlowConfig):
     if levels is None:
       levels = np.linspace(*clim, 10)
     vort = fd.project(fd.curl(self.u), self.pressure_space)
+    fig, ax = plt.subplots(1, 1, figsize=(7.5, 3))
     im = tricontourf(
         vort,
         cmap=cmap,
@@ -194,9 +195,13 @@ class CylinderBase(FlowConfig):
         extend="both",
         **kwargs,
     )
-
     cyl = plt.Circle((0, 0), 0.5, edgecolor="k", facecolor="gray")
     im.axes.add_artist(cyl)
+    ax.set_xlim([-2, 9])
+    ax.set_ylim([-2, 2])
+    ax.set_facecolor("grey")
+    plt.savefig("vorticity.png")
+    plt.close(fig)
 
 
 class RotaryCylinder(CylinderBase):
